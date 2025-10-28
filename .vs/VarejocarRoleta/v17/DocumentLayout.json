@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\pages\\roleta.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:pages\\roleta.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\pages\\crud.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:pages\\crud.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\pages\\crud.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:pages\\crud.razor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|c:\\users\\carhill\\source\\repos\\varejocarroleta\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14899F30-4BBC-4DFE-A7EE-F00BE170DB2F}|VarejocarRoleta.csproj|solutionrelative:layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 246,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-28T17:25:26.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\Counter.razor",
+              "RelativeToolTip": "Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T17:08:31.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Roleta.razor",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\Roleta.razor",
+              "RelativeDocumentMoniker": "Pages\\Roleta.razor",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\Roleta.razor",
+              "RelativeToolTip": "Pages\\Roleta.razor",
+              "ViewState": "AgIAABQAAAAAAAAAAAAewBwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T16:52:19.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T16:40:19.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T16:40:03.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CRUD.razor",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\CRUD.razor",
+              "RelativeDocumentMoniker": "Pages\\CRUD.razor",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\CRUD.razor",
+              "RelativeToolTip": "Pages\\CRUD.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-28T16:30:35.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CRUD.razor.cs",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\CRUD.razor.cs",
+              "RelativeDocumentMoniker": "Pages\\CRUD.razor.cs",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Pages\\CRUD.razor.cs",
+              "RelativeToolTip": "Pages\\CRUD.razor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T16:31:01.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Carhill\\source\\repos\\VarejocarRoleta\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T16:29:51.102Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 154,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 442,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

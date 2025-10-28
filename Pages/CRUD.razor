@@ -1,0 +1,105 @@
+﻿@page "/roleta-crud"
+@using Blazored.LocalStorage
+@using VarejocarRoleta.Model
+@inject Blazored.LocalStorage.ILocalStorageService localStorage
+
+
+<h3>CRUD da Roleta</h3>
+
+<div class="mb-3">
+    <input @bind="novoItemNome" placeholder="Nome da opção" class="form-control" />
+    <button class="btn btn-primary mt-2" @onclick="AdicionarItem">Adicionar</button>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nome</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in itens)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>
+                    @if (editandoItemId == item.Id)
+                    {
+                        <input @bind="editandoItemNome" class="form-control" />
+                    }
+                    else
+                    {
+                        @item.Nome
+                    }
+                </td>
+                <td>
+                    @if (editandoItemId == item.Id)
+                    {
+                        <button class="btn btn-success btn-sm" @onclick="() => SalvarEdicao(item.Id)">Salvar</button>
+                        <button class="btn btn-secondary btn-sm" @onclick="CancelarEdicao">Cancelar</button>
+                    }
+                    else
+                    {
+                        <button class="btn btn-warning btn-sm" @onclick="() => EditarItem(item)">Editar</button>
+                        <button class="btn btn-danger btn-sm" @onclick="() => RemoverItem(item.Id)">Remover</button>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<RoletaItem> itens = new();
+    private string novoItemNome = "";
+    private int editandoItemId = -1;
+    private string editandoItemNome = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        itens = await localStorage.GetItemAsync<List<RoletaItem>>("roletaItens") ?? new List<RoletaItem>();
+    }
+
+    private async Task AdicionarItem()
+    {
+        if (string.IsNullOrWhiteSpace(novoItemNome)) return;
+
+        int novoId = itens.Count > 0 ? itens.Max(x => x.Id) + 1 : 1;
+        itens.Add(new RoletaItem { Id = novoId, Nome = novoItemNome });
+        await localStorage.SetItemAsync("roletaItens", itens);
+        novoItemNome = "";
+    }
+
+    private void EditarItem(RoletaItem item)
+    {
+        editandoItemId = item.Id;
+        editandoItemNome = item.Nome;
+    }
+
+    private async Task SalvarEdicao(int id)
+    {
+        var item = itens.FirstOrDefault(x => x.Id == id);
+        if (item != null)
+        {
+            item.Nome = editandoItemNome;
+            await localStorage.SetItemAsync("roletaItens", itens);
+        }
+        editandoItemId = -1;
+        editandoItemNome = "";
+    }
+
+    private void CancelarEdicao()
+    {
+        editandoItemId = -1;
+        editandoItemNome = "";
+    }
+
+    private async Task RemoverItem(int id)
+    {
+        itens.RemoveAll(x => x.Id == id);
+        await localStorage.SetItemAsync("roletaItens", itens);
+    }
+}
+
