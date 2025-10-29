@@ -7,15 +7,15 @@ namespace VarejocarRoleta.Pages
 {
     public partial class CRUD
     {
-        private List<RoletaItem> minhaLista = new List<RoletaItem>();
+        private List<Produto> minhaLista = new List<Produto>();
 
       
         public async Task ManipularListaAsync(ILocalStorageService localStorage)
         {
-            minhaLista = await localStorage.GetItemAsync<List<RoletaItem>>("roletaItens") ?? new List<RoletaItem>();
+            minhaLista = await localStorage.GetItemAsync<List<Produto>>("roletaItens") ?? new List<Produto>();
 
-            // Adicionar
-            minhaLista.Add(new RoletaItem { Id = 1, Nome = "Prêmio 1" });
+          
+            minhaLista.Add(new Produto { Id = 1, Nome = "Prêmio 1" });
             await localStorage.SetItemAsync("roletaItens", minhaLista);
 
        

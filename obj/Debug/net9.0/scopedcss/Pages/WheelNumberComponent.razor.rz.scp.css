@@ -1,0 +1,92 @@
+body[b-f333rju1f0] {
+    li
+
+{
+    position: absolute;
+    height: 700px;
+    width: 90px; /* largura proporcional ao número de setores */
+    left: 310px; /* centralização */
+    border-top: 350px solid #000; /* cor padrão do setor */
+    border-left: 45px solid transparent;
+    border-right: 45px solid transparent;
+    box-sizing: border-box;
+    margin-top: -16px;
+    transform-origin: bottom center;
+}
+
+/* Cores alternadas — ajuste conforme o tema */
+li.red[b-f333rju1f0] {
+    border-top-color: #ff0000;
+}
+
+li.green[b-f333rju1f0] {
+    border-top-color: #009933;
+}
+
+li span.number[b-f333rju1f0] {
+    z-index: 5;
+    width: 90px;
+    height: 40px;
+    display: inline-block;
+    position: absolute;
+    color: #fff;
+    top: -360px;
+    margin-left: -45px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+li span.ball-container[b-f333rju1f0] {
+    z-index: 6;
+    width: 90px;
+    height: 20px;
+    top: -250px;
+    display: block;
+    position: absolute;
+    margin-left: -45px;
+    text-align: center;
+}
+
+    li span.ball-container span.ball[b-f333rju1f0] {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background-color: #fff;
+        display: inline-block;
+    }
+
+/* --- Rotação para 8 setores --- */
+li:nth-child(1)[b-f333rju1f0] {
+    transform: rotateZ(0deg);
+}
+
+li:nth-child(2)[b-f333rju1f0] {
+    transform: rotateZ(45deg);
+}
+
+li:nth-child(3)[b-f333rju1f0] {
+    transform: rotateZ(90deg);
+}
+
+li:nth-child(4)[b-f333rju1f0] {
+    transform: rotateZ(135deg);
+}
+
+li:nth-child(5)[b-f333rju1f0] {
+    transform: rotateZ(180deg);
+}
+
+li:nth-child(6)[b-f333rju1f0] {
+    transform: rotateZ(225deg);
+}
+
+li:nth-child(7)[b-f333rju1f0] {
+    transform: rotateZ(270deg);
+}
+
+li:nth-child(8)[b-f333rju1f0] {
+    transform: rotateZ(315deg);
+}
+
+}

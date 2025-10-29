@@ -52,14 +52,14 @@
 </table>
 
 @code {
-    private List<RoletaItem> itens = new();
+    private List<Produto> itens = new();
     private string novoItemNome = "";
     private int editandoItemId = -1;
     private string editandoItemNome = "";
 
     protected override async Task OnInitializedAsync()
     {
-        itens = await localStorage.GetItemAsync<List<RoletaItem>>("roletaItens") ?? new List<RoletaItem>();
+        itens = await localStorage.GetItemAsync<List<Produto>>("roletaItens") ?? new List<Produto>();
     }
 
     private async Task AdicionarItem()
@@ -67,12 +67,12 @@
         if (string.IsNullOrWhiteSpace(novoItemNome)) return;
 
         int novoId = itens.Count > 0 ? itens.Max(x => x.Id) + 1 : 1;
-        itens.Add(new RoletaItem { Id = novoId, Nome = novoItemNome });
+        itens.Add(new Produto { Id = novoId, Nome = novoItemNome });
         await localStorage.SetItemAsync("roletaItens", itens);
         novoItemNome = "";
     }
 
-    private void EditarItem(RoletaItem item)
+    private void EditarItem(Produto item)
     {
         editandoItemId = item.Id;
         editandoItemNome = item.Nome;

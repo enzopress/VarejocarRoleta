@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VarejocarRoleta")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23f93f2ea1908415b215a26b8fc9f53f85760e2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("VarejocarRoleta")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VarejocarRoleta")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
